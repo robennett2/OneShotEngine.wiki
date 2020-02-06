@@ -14,6 +14,7 @@ The two macros are defined as:
 
 `
 #define OSE_NEW_1(x) new(__LINE__, __FILE__) x
+
 #define OSE_NEW_2(x, heap) new(__LINE__, __FILE__, heap) x
 `
 
@@ -21,5 +22,6 @@ The first simply allocates memory for a type x, the second allows you to specify
 
 `
 int* pA = OSE_NEW(int);
+
 int* pB = OSE_NEW(int, "numbers");
 `
